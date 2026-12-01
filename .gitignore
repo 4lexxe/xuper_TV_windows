@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+*.user
+.vs/
+session.json
+relays.json
+domains.json
+autolog.txt
+*.log

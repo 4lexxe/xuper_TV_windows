@@ -1,0 +1,1055 @@
+{
+  "_nota": "Respaldo FTA publico para canales live cuando el CDN propietario (P2P) no responde en PC. Clave = nombre del canal normalizado (mayusculas, sin acentos, sin espacios, sin sufijo HD/FHD). Cada canal lista URLs en orden de preferencia; 'referer' es opcional y se pasa al reproductor. Claves adicionales generadas por cruce automatico con iptv-org (preferencia de pais del grupo; revisar si una señal emite contenido de otra region).",
+  "CANAL24HORAS": [
+    {
+      "url": "https://mdstrm.com/live-stream-playlist/689ba606ecfe7915e1f8f741.m3u8"
+    },
+    {
+      "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8"
+    }
+  ],
+  "CNNCHILE": [
+    {
+      "url": "https://redirector.rudo.video/hls-video/lvcl5/cnn/cnn.smil/playlist.m3u8",
+      "referer": "https://rudo.video/"
+    },
+    {
+      "url": "https://unlimited1-cl.dps.live/cnn/cnn.smil/playlist.m3u8"
+    }
+  ],
+  "CNNESPANOL": [
+    {
+      "url": "https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8"
+    }
+  ],
+  "CNNINTERNACIONAL": [
+    {
+      "url": "https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8"
+    },
+    {
+      "url": "https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFUSA.m3u8"
+    }
+  ],
+  "BLOOMBERGTV": [
+    {
+      "url": "https://bloomberg.com/media-manifest/streams/qt.m3u8"
+    }
+  ],
+  "MSNBCUS": [
+    {
+      "url": "https://tvsen6.aynaott.com/msnbc/index.m3u8"
+    }
+  ],
+  "CNBCUS": [
+    {
+      "url": "https://tvsen6.aynaott.com/cnbc/index.m3u8"
+    }
+  ],
+  "NTN24": [
+    {
+      "url": "https://stream1.bitred.cl/ntn24/index.m3u8"
+    }
+  ],
+  "EURONEWS": [
+    {
+      "url": "https://dash4.antik.sk/live/test_euronews/playlist.m3u8"
+    },
+    {
+      "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-es/26382/index.m3u8"
+    }
+  ],
+  "AMERICATEVE": [
+    {
+      "url": "https://live.gideo.video/americateve2/master.m3u8"
+    }
+  ],
+  "DWENESPANOL": [
+    {
+      "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8"
+    }
+  ],
+  "FOXNEWSUS": [
+    {
+      "url": "https://tvsen6.aynaott.com/foxnews/index.m3u8"
+    }
+  ],
+  "HISPANTV": [
+    {
+      "url": "https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8"
+    },
+    {
+      "url": "https://live2.presstv.ir/live/smil:live.smil/playlist.m3u8"
+    }
+  ],
+  "24HORAS": [
+    {
+      "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8"
+    },
+    {
+      "url": "https://viamotionhsi.netplus.ch/live/eds/canal24horas/browser-HLS8/canal24horas.m3u8"
+    }
+  ],
+  "TVEINTERNACIONAL": [
+    {
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8"
+    }
+  ],
+  "AMC": [
+    {
+      "url": "http://41.205.93.154/AMC/index.m3u8"
+    },
+    {
+      "url": "https://amchls.wns.live/hls/stream.m3u8"
+    }
+  ],
+  "AXN": [
+    {
+      "url": "http://170.83.16.50/AXN/index.m3u8"
+    },
+    {
+      "url": "http://188.115.15.121:8000/play/a02z"
+    }
+  ],
+  "AXNWHITE": [
+    {
+      "url": "http://92.114.85.87:8014/play/a004/index.m3u8"
+    },
+    {
+      "url": "https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/axwhite/usergenx23rnd.m3u8"
+    }
+  ],
+  "ADN40": [
+    {
+      "url": "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8"
+    }
+  ],
+  "ATV": [
+    {
+      "url": "http://190.93.224.42/ATV/index.m3u8"
+    },
+    {
+      "url": "http://45.171.108.253:8888/ATV/index.m3u8"
+    }
+  ],
+  "ANIMALPLANET": [
+    {
+      "url": "http://213.91.179.28:8000/play/a05r"
+    },
+    {
+      "url": "http://88.212.15.50/live/test_animal_planet_hd_hevc/playlist.m3u8"
+    }
+  ],
+  "AZCORAZON": [
+    {
+      "url": "http://200.115.120.1:8000/play/ca020/index.m3u8"
+    }
+  ],
+  "AZTECAINTERNACIONAL": [
+    {
+      "url": "http://167.249.23.102:8000/play/a0a3/index.m3u8"
+    }
+  ],
+  "AZCINEMA": [
+    {
+      "url": "http://15.204.196.147:22880/CABLE-MAGES-AZCINEMA/video.m3u8"
+    }
+  ],
+  "AZTECA7": [
+    {
+      "url": "http://187.245.231.226:8000/play/a0uz/index.m3u8"
+    }
+  ],
+  "ARTE1": [
+    {
+      "url": "http://45.177.114.115/ARTE1/index.m3u8"
+    }
+  ],
+  "ALJAZEERA": [
+    {
+      "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8"
+    }
+  ],
+  "ALIENTOVISION": [
+    {
+      "url": "https://627bb251f23c7.streamlock.net:444/Alientoenvivo/Alientoenvivo/playlist.m3u8"
+    }
+  ],
+  "BANDAMAX": [
+    {
+      "url": "http://181.78.106.127:5000/play/ca064/index.m3u8"
+    }
+  ],
+  "BOLIVIATV": [
+    {
+      "url": "http://190.181.61.93:8000/play/a001/index.m3u8"
+    }
+  ],
+  "BOLIVISION": [
+    {
+      "url": "http://190.181.61.93:8000/play/a00j/index.m3u8"
+    }
+  ],
+  "BITME": [
+    {
+      "url": "https://cablered.iptvperu.tv:1936/cablered/bitme-srt_new/playlist.m3u8"
+    }
+  ],
+  "BOBESPONJA": [
+    {
+      "url": "https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8"
+    }
+  ],
+  "BAND": [
+    {
+      "url": "http://170.84.165.204/BAND_HD/index.m3u8"
+    }
+  ],
+  "BANDNEWS": [
+    {
+      "url": "https://cdn-5.nxplay.com.br/BAND_NEWS/index.m3u8"
+    }
+  ],
+  "WINSPORTS": [
+    {
+      "url": "http://138.121.15.230:9002/WIN-SPORT/index.m3u8"
+    }
+  ],
+  "CANALTRO": [
+    {
+      "url": "http://138.94.3.106:8000/play/a07i/index.m3u8"
+    }
+  ],
+  "CANALN": [
+    {
+      "url": "http://190.108.91.206:9050/play/a0bd/index.m3u8"
+    }
+  ],
+  "CARTOONNETWORK": [
+    {
+      "url": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun"
+    },
+    {
+      "url": "https://vodzong.mjunoon.tv:8087/streamtest/cartoon-network-87/live/87H/chunks.m3u8"
+    }
+  ],
+  "CANAL5": [
+    {
+      "url": "http://45.181.87.106/CANAL5HD/index.m3u8"
+    },
+    {
+      "url": "https://tinyurl.com/canal5uy"
+    }
+  ],
+  "CANAL7JUJUY": [
+    {
+      "url": "https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8"
+    }
+  ],
+  "CANAL9": [
+    {
+      "url": "https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8"
+    }
+  ],
+  "CLAROCINEMA": [
+    {
+      "url": "http://45.171.64.30:6060/play/a039/index.m3u8"
+    }
+  ],
+  "COMEDYCENTRAL": [
+    {
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8"
+    },
+    {
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8"
+    }
+  ],
+  "CINELATINO": [
+    {
+      "url": "http://168.196.127.137:6001/play/a08o/index.m3u8"
+    }
+  ],
+  "CINEMAX": [
+    {
+      "url": "http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8"
+    }
+  ],
+  "CINECANAL": [
+    {
+      "url": "http://15.204.246.24:8080/CinecanalHD/index.m3u8"
+    }
+  ],
+  "CHILEVISION": [
+    {
+      "url": "http://15.204.246.24:8080/CHVHD/index.m3u8"
+    }
+  ],
+  "COLOSALTV": [
+    {
+      "url": "https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8"
+    }
+  ],
+  "CARACOLINTERNACIONAL": [
+    {
+      "url": "http://45.5.117.57:8200/play/a0e9/index.m3u8"
+    }
+  ],
+  "COMBATE": [
+    {
+      "url": "http://143.14.134.107/167/index.m3u8"
+    }
+  ],
+  "CABLENOTICIAS": [
+    {
+      "url": "http://181.78.211.244:8005/play/a09u/index.m3u8"
+    }
+  ],
+  "COOKINGCHANNEL": [
+    {
+      "url": "http://23.237.104.106:8080/USA_COOKING/index.m3u8"
+    }
+  ],
+  "DAZNF1": [
+    {
+      "url": "http://45.134.141.161:2200/ARG/Formula_1_HD/index.m3u8"
+    }
+  ],
+  "DEPELICULAPLUS": [
+    {
+      "url": "http://200.115.120.1:8000/play/ca030/index.m3u8"
+    }
+  ],
+  "DISCOVERYTURBO": [
+    {
+      "url": "https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8"
+    },
+    {
+      "url": "http://37.49.224.5/stream/13/index.m3u8"
+    }
+  ],
+  "DISCOVERYWORLD": [
+    {
+      "url": "http://168.196.127.137:6001/play/a097/index.m3u8"
+    }
+  ],
+  "DISNEYJUNIOR": [
+    {
+      "url": "http://111.88.7.92:8000/play/a00o/index.m3u8"
+    },
+    {
+      "url": "https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8"
+    }
+  ],
+  "DISNEYXD": [
+    {
+      "url": "http://185.227.34.179:8080/disney-xd/index.m3u8"
+    },
+    {
+      "url": "http://89.187.179.148:826/1368/gXwiagaXda/1672"
+    }
+  ],
+  "DISTRITOCOMEDIA": [
+    {
+      "url": "http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8"
+    }
+  ],
+  "ECOTELTV": [
+    {
+      "url": "https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8"
+    }
+  ],
+  "ECUADORTV": [
+    {
+      "url": "http://45.224.97.181:9999/EcuadorTV/index.m3u8"
+    }
+  ],
+  "ECUAVISA": [
+    {
+      "url": "http://45.171.108.253:8888/ECUAVISA/index.m3u8"
+    }
+  ],
+  "ELGOURMET": [
+    {
+      "url": "http://15.204.246.24:8080/ElGourmetHD/index.m3u8"
+    }
+  ],
+  "EUROPAEUROPA": [
+    {
+      "url": "http://38.252.238.18:8000/play/a01d/index.m3u8"
+    }
+  ],
+  "EXITOSATV": [
+    {
+      "url": "http://190.93.224.42/EXITOSA/index.m3u8"
+    }
+  ],
+  "EWTN": [
+    {
+      "url": "https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8"
+    },
+    {
+      "url": "https://cdn3.wowza.com/1/QjRzVXJtVml5SUVx/WGJRSWxz/hls/live/playlist.m3u8"
+    }
+  ],
+  "ENLACE": [
+    {
+      "url": "http://45.5.117.57:8999/play/a01c/index.m3u8"
+    }
+  ],
+  "FOXDEPORTES": [
+    {
+      "url": "https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8"
+    }
+  ],
+  "FOODNETWORK": [
+    {
+      "url": "http://88.212.15.50/live/test_food_network_atk_tv/playlist.m3u8"
+    },
+    {
+      "url": "http://88.212.7.14/live/fn_hungary/index.m3u8"
+    }
+  ],
+  "FOROTV": [
+    {
+      "url": "https://mc.servidor.stream:19360/8274/8274.m3u8"
+    }
+  ],
+  "GOLDEN": [
+    {
+      "url": "http://15.204.196.147:22880/RECEPCION-GOLDEN_LAT-FHD/video.m3u8"
+    }
+  ],
+  "GOLDENEDGE": [
+    {
+      "url": "http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8"
+    }
+  ],
+  "GOLDENPREMIER": [
+    {
+      "url": "http://200.57.28.141:8540/play/a0ln"
+    }
+  ],
+  "GOLDENPREMIER2": [
+    {
+      "url": "http://200.57.28.141:8540/play/a0lo"
+    }
+  ],
+  "GUATEVISION": [
+    {
+      "url": "http://200.115.120.1:8000/play/ca066/index.m3u8"
+    }
+  ],
+  "GAMAVISION": [
+    {
+      "url": "http://45.224.97.181:9999/Gamavision/index.m3u8"
+    }
+  ],
+  "GIGAVISION": [
+    {
+      "url": "http://158.172.155.130:8000/play/a0e7/index.m3u8"
+    }
+  ],
+  "GAMESHOWNETWORK": [
+    {
+      "url": "https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8"
+    }
+  ],
+  "HBO": [
+    {
+      "url": "http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8"
+    },
+    {
+      "url": "https://rundle.tv/proxy5.php?src=https://thor1.syndula001.cfd/h1/usergendx172s9rnd.m3u8"
+    }
+  ],
+  "HBO2": [
+    {
+      "url": "http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8"
+    },
+    {
+      "url": "http://185.227.34.179:8080/hbo-2-hd/index.m3u8"
+    }
+  ],
+  "HTV": [
+    {
+      "url": "http://45.171.64.30:6060/play/a012/index.m3u8"
+    }
+  ],
+  "HGTV": [
+    {
+      "url": "http://tvsen7.aynascope.net/hgtv/index.m3u8"
+    },
+    {
+      "url": "http://88.212.15.50/live/test_hgtv_hevc_25p/playlist.m3u8"
+    }
+  ],
+  "HISTORY": [
+    {
+      "url": "http://45.177.114.114/HISTORY/index.m3u8"
+    },
+    {
+      "url": "https://lb.iptvnetwork.net/ls28/10022/playlist.m3u8"
+    }
+  ],
+  "IVC": [
+    {
+      "url": "http://200.59.191.177:8000/play/a00j/index.m3u8"
+    }
+  ],
+  "LA1": [
+    {
+      "url": "https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8"
+    }
+  ],
+  "LA2": [
+    {
+      "url": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/la2.m3u8"
+    }
+  ],
+  "LARED": [
+    {
+      "url": "https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8"
+    }
+  ],
+  "LAKALLE": [
+    {
+      "url": "http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8"
+    }
+  ],
+  "LATELE": [
+    {
+      "url": "http://190.93.224.42/LA-TELE/index.m3u8"
+    },
+    {
+      "url": "http://190.128.214.97:64333/play/a03i/index.m3u8"
+    }
+  ],
+  "LIFETIME": [
+    {
+      "url": "https://tvsen7.aynascope.net/lifetime/index.m3u8"
+    }
+  ],
+  "LOVENATURE": [
+    {
+      "url": "https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8"
+    },
+    {
+      "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8"
+    }
+  ],
+  "LATINA": [
+    {
+      "url": "http://190.93.224.42/LATINA/index.m3u8"
+    }
+  ],
+  "LAVOZDEMARIA": [
+    {
+      "url": "https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8"
+    }
+  ],
+  "MEGA": [
+    {
+      "url": "http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/mega.mpd"
+    }
+  ],
+  "MTV": [
+    {
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8"
+    },
+    {
+      "url": "https://ma.anixa.tv/clips/stream/mtv/playlist.php"
+    }
+  ],
+  "MULTIMEDIOSGUADALAJARA": [
+    {
+      "url": "https://mdstrm.com/live-stream-playlist/5c54d38ca392a5119bb0aa0d.m3u8"
+    }
+  ],
+  "MUSICTOP": [
+    {
+      "url": "http://190.128.214.97:64333/play/a06o/index.m3u8"
+    }
+  ],
+  "MEGATV": [
+    {
+      "url": "https://www.desde-paraguay.com/mega.m3u8"
+    }
+  ],
+  "MULTIPREMIER": [
+    {
+      "url": "http://168.196.127.137:6001/play/a08n/index.m3u8"
+    }
+  ],
+  "MANAVISION": [
+    {
+      "url": "https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8"
+    }
+  ],
+  "NBC": [
+    {
+      "url": "http://stream.cammonitorplus.net/1785/index.m3u8"
+    }
+  ],
+  "NICKTOONS": [
+    {
+      "url": "http://88.212.15.50/live/test_nicktoons/playlist.m3u8"
+    },
+    {
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8"
+    }
+  ],
+  "NICKELODEON": [
+    {
+      "url": "http://87.120.179.187:8000/play/a00x"
+    },
+    {
+      "url": "http://5.175.174.49:1234/stream/maxtvhr/nickelodeonhr/master.m3u8"
+    }
+  ],
+  "NOVA": [
+    {
+      "url": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/nova.mpd"
+    },
+    {
+      "url": "https://ignac16.github.io/voxel-tv-streams/nova.mpd"
+    }
+  ],
+  "NFLNETWORK": [
+    {
+      "url": "https://tvsen6.aynaott.com/nfl/index.m3u8"
+    }
+  ],
+  "OVACIONTV": [
+    {
+      "url": "http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8"
+    }
+  ],
+  "PAKAPAKA": [
+    {
+      "url": "http://138.59.227.20:8000/play/a05t/index.m3u8"
+    }
+  ],
+  "RTS": [
+    {
+      "url": "http://45.171.108.253:8888/RTS/index.m3u8"
+    }
+  ],
+  "REDBULLTVUS": [
+    {
+      "url": "https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8"
+    }
+  ],
+  "REDUNO": [
+    {
+      "url": "http://190.181.61.93:8000/play/a002/index.m3u8"
+    }
+  ],
+  "RCNNOVELAS": [
+    {
+      "url": "https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8"
+    }
+  ],
+  "RTU": [
+    {
+      "url": "http://45.224.97.181:9999/RTU/index.m3u8"
+    }
+  ],
+  "STARCHANNEL": [
+    {
+      "url": "http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8"
+    },
+    {
+      "url": "http://190.61.47.54:8000/play/a035/index.m3u8"
+    }
+  ],
+  "STARZKIDSFAMILY": [
+    {
+      "url": "http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8"
+    }
+  ],
+  "SONYMOVIES": [
+    {
+      "url": "http://45.177.114.115/SONY_MOVIES/index.m3u8"
+    },
+    {
+      "url": "https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8"
+    }
+  ],
+  "SUNCHANNEL": [
+    {
+      "url": "http://168.196.127.137:6001/play/a06p/index.m3u8"
+    }
+  ],
+  "SANJOSETV": [
+    {
+      "url": "https://rtmp.info/sanjosetv/envivo/playlist.m3u8"
+    }
+  ],
+  "SUNDANCETV": [
+    {
+      "url": "http://92.114.85.87:8003/play/a004/index.m3u8"
+    },
+    {
+      "url": "https://cdn.stmify.com/zapitv/stream/SUNDANCE_TV/sundance_hd.mpd"
+    }
+  ],
+  "SENALCOLOMBIA": [
+    {
+      "url": "http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8"
+    }
+  ],
+  "TCTELEVISION": [
+    {
+      "url": "http://45.224.97.181:9999/TC/index.m3u8"
+    }
+  ],
+  "TNTSPORTS": [
+    {
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8"
+    },
+    {
+      "url": "http://181.78.79.131:8000/play/a0mo"
+    }
+  ],
+  "TNTSPORTSPREMIUM": [
+    {
+      "url": "https://play-fulltv.com.ar/playtvpre/tntsportschile.m3u8"
+    }
+  ],
+  "TELEPACIFICO": [
+    {
+      "url": "http://138.121.15.230:9002/TELEPACIFICO/index.m3u8"
+    }
+  ],
+  "TELEMUNDOINTERNACIONAL": [
+    {
+      "url": "http://45.173.231.22:8000/play/a01h/index.m3u8"
+    }
+  ],
+  "TELEHIT": [
+    {
+      "url": "http://186.148.196.100:8000/play/a01s"
+    }
+  ],
+  "TELEANTIOQUIA": [
+    {
+      "url": "http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8"
+    }
+  ],
+  "TELECARIBE": [
+    {
+      "url": "http://138.121.15.230:9002/TELECARIBE/index.m3u8"
+    }
+  ],
+  "TENNISCHANNEL": [
+    {
+      "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8"
+    }
+  ],
+  "THEWEATHERCHANNEL": [
+    {
+      "url": "https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8"
+    }
+  ],
+  "TLC": [
+    {
+      "url": "http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8"
+    },
+    {
+      "url": "https://s6.hopslan.com/tlcX/index.m3u8"
+    }
+  ],
+  "TVN": [
+    {
+      "url": "http://15.204.246.24:8080/TVNHD/index.m3u8"
+    },
+    {
+      "url": "https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8"
+    }
+  ],
+  "TVAGRO": [
+    {
+      "url": "http://190.61.47.54:8000/play/a01k/index.m3u8"
+    }
+  ],
+  "TVPERU": [
+    {
+      "url": "http://181.224.200.5:2277/play/a0dx/index.m3u8"
+    }
+  ],
+  "TELESUR": [
+    {
+      "url": "http://181.78.211.244:8005/play/a0cc/index.m3u8"
+    },
+    {
+      "url": "https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8"
+    }
+  ],
+  "TELEISLAS": [
+    {
+      "url": "http://190.61.47.54:8000/play/a015/index.m3u8"
+    }
+  ],
+  "TBS": [
+    {
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8"
+    }
+  ],
+  "TCM": [
+    {
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8"
+    }
+  ],
+  "TOONCAST": [
+    {
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8"
+    }
+  ],
+  "TURBO": [
+    {
+      "url": "https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8"
+    }
+  ],
+  "TELEFUTURO": [
+    {
+      "url": "https://hls.tvabierta.net/hls/023.m3u8"
+    },
+    {
+      "url": "http://158.172.217.18:8000/play/a0ns/index.m3u8"
+    }
+  ],
+  "TELEVEN": [
+    {
+      "url": "http://38.134.250.110:8000/play/a02i/index.m3u8"
+    }
+  ],
+  "TEENNICK": [
+    {
+      "url": "http://92.114.85.87:8010/play/a009/index.m3u8"
+    },
+    {
+      "url": "http://tvsen7.aynascope.net/teennick/index.m3u8"
+    }
+  ],
+  "TELEMEDELLIN": [
+    {
+      "url": "http://181.78.82.130:8000/play/a0ru/index.m3u8"
+    }
+  ],
+  "TELECAFE": [
+    {
+      "url": "http://138.121.15.230:9002/TELECAFE/index.m3u8"
+    },
+    {
+      "url": "https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8"
+    }
+  ],
+  "TELERAMA": [
+    {
+      "url": "https://play.once.net.ec/telerama/live.tv/538.m3u8"
+    },
+    {
+      "url": "https://58d921499d3d3.streamlock.net/TeleRama/livestream/playlist.m3u8"
+    }
+  ],
+  "TOPCRIME": [
+    {
+      "url": "https://live3-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(lt)/index.m3u8"
+    }
+  ],
+  "TELEFORMULA": [
+    {
+      "url": "https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8"
+    }
+  ],
+  "TELEMADRID": [
+    {
+      "url": "https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8"
+    }
+  ],
+  "TELEAMAZONAS": [
+    {
+      "url": "http://45.171.108.253:8888/TELEAMAZONAS/index.m3u8"
+    }
+  ],
+  "UNIVERSALCINEMA": [
+    {
+      "url": "http://45.167.1.138:8000/play/a06m"
+    }
+  ],
+  "UNIVISIONWEST": [
+    {
+      "url": "https://streaming-live-fcdn.api.prd.univisionnow.com/uniwest/uniwest.isml/hls/uniwest.m3u8"
+    }
+  ],
+  "UNETV": [
+    {
+      "url": "http://45.166.93.156:9999/play/a0jo/index.m3u8"
+    }
+  ],
+  "UNITEL": [
+    {
+      "url": "http://190.181.61.93:8000/play/1909/index.m3u8"
+    },
+    {
+      "url": "https://play.agenciastreaming.com:8081/uniteltv/index.m3u8"
+    }
+  ],
+  "URBANOTV": [
+    {
+      "url": "https://59ef525c24caa.streamlock.net/tvurbano/tvurbano/playlist.m3u8"
+    }
+  ],
+  "VTV": [
+    {
+      "url": "https://5f700d5b2c46f.streamlock.net/vertv/vertv/playlist.m3u8"
+    },
+    {
+      "url": "https://d3q93l5bumjyoq.cloudfront.net/index.m3u8"
+    }
+  ],
+  "VENEVISION": [
+    {
+      "url": "http://181.78.8.199:8000/play/a0if/index.m3u8"
+    }
+  ],
+  "VALETV": [
+    {
+      "url": "https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8"
+    }
+  ],
+  "ZOOMOO": [
+    {
+      "url": "https://zoomoo-samsungau.amagi.tv/playlist.m3u8"
+    }
+  ],
+  "USANETWORK": [
+    {
+      "url": "http://200.32.231.178/USA_NETWORK/index.m3u8"
+    }
+  ],
+  "MERIDIANOTV": [
+    {
+      "url": "http://181.78.8.199:8000/play/a0fr/index.m3u8"
+    }
+  ],
+  "TRUTV": [
+    {
+      "url": "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8"
+    }
+  ],
+  "RETROTV": [
+    {
+      "url": "https://freecast-lukentvlive.vgcdn.net/out/v1/665e9f91614b43b0a0654e9317f1d9f3/index.m3u8"
+    }
+  ],
+  "TLESTRELLA": [
+    {
+      "url": "https://edge.enhdtv.com/teleestrella/index.m3u8"
+    }
+  ],
+  "TVCULTURAS": [
+    {
+      "url": "http://15.204.246.24:8080/TVCulturasSD/index.m3u8"
+    }
+  ],
+  "NUEVOTIEMPO": [
+    {
+      "url": "https://stream.live.novotempo.com/tv/smil:tvnuevotiempo.smil/playlist.m3u8"
+    }
+  ],
+  "VIDEOTOURCHANNEL": [
+    {
+      "url": "https://59ef525c24caa.streamlock.net/videotour/videotour/playlist.m3u8"
+    }
+  ],
+  "CANALI": [
+    {
+      "url": "https://streaming.canal-i.com/canal-i/live/master.m3u8"
+    }
+  ],
+  "CANAL4RD": [
+    {
+      "url": "https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8"
+    }
+  ],
+  "MYTIMEMOVIENETWORK": [
+    {
+      "url": "https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8"
+    },
+    {
+      "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8"
+    }
+  ],
+  "3ABNLATINO": [
+    {
+      "url": "http://138.59.177.78:9999/play/a0a3/index.m3u8"
+    }
+  ],
+  "FISHTV": [
+    {
+      "url": "http://190.128.214.97:64333/play/a006/index.m3u8"
+    }
+  ],
+  "ABYAYALATV": [
+    {
+      "url": "http://15.204.246.24:8080/AbyaYalaTvHD/index.m3u8"
+    }
+  ],
+  "USMPTV": [
+    {
+      "url": "http://187.102.210.46/USMP/index.m3u8"
+    }
+  ],
+  "GLOBOVISION": [
+    {
+      "url": "https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8"
+    }
+  ],
+  "KARIBENA": [
+    {
+      "url": "http://187.102.210.46/KARIBENA/index.m3u8"
+    }
+  ],
+  "NSTV": [
+    {
+      "url": "https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8"
+    }
+  ],
+  "TNT": [
+    {
+      "url": "http://31.148.5.241/kanal_19/index.m3u8"
+    },
+    {
+      "url": "http://45.153.24.78/TNT/index.m3u8"
+    }
+  ],
+  "PARAMOUNTNETWORK": [
+    {
+      "url": "http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8"
+    },
+    {
+      "url": "https://guard.sekobes.workers.dev/?url=https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3390498693"
+    }
+  ],
+  "NICKJR": [
+    {
+      "url": "http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8"
+    },
+    {
+      "url": "http://102.129.186.182:81/nick/index.m3u8"
+    }
+  ],
+  "VENUS": [
+    {
+      "url": "http://103.250.28.74:8000/play/a04x/index.m3u8"
+    }
+  ],
+  "STINGRAYPOPADULT": [
+    {
+      "url": "https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8"
+    }
+  ]
+}
