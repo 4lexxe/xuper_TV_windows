@@ -142,4 +142,53 @@ public partial class MainWindow
         }
         SettingsPinMsg.Visibility = Visibility.Visible;
     }
+
+    private void ExportSession_Click(object sender, RoutedEventArgs e)
+    {
+        SessionMsg.Visibility = Visibility.Collapsed;
+        try
+        {
+            if (!File.Exists(SessionPath))
+            {
+                SessionMsg.Text = "No hay sesión activa para exportar.";
+                SessionMsg.Foreground = System.Windows.Media.Brushes.Salmon;
+                SessionMsg.Visibility = Visibility.Visible;
+                return;
+            }
+            var picker = new Microsoft.Win32.SaveFileDialog
+            {
+                Title = "Exportar sesión",
+                Filter = "Archivo de sesión (*.json)|*.json",
+                FileName = "xuper-session.json",
+                InitialDirectory = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+            };
+            if (picker.ShowDialog(this) != true) return;
+            File.Copy(SessionPath, picker.FileName, overwrite: true);
+            SessionMsg.Text = $"Sesión exportada a {picker.FileName}";
+            SessionMsg.Foreground = (System.Windows.Media.Brush)FindResource("Muted");
+            SessionMsg.Visibility = Visibility.Visible;
+        }
+        catch (Exception ex)
+        {
+            SessionMsg.Text = $"No se pudo exportar: {ex.Message}";
+            SessionMsg.Foreground = System.Windows.Media.Brushes.Salmon;
+            SessionMsg.Visibility = Visibility.Visible;
+        }
+    }
+
+    private async void ReactivateSession_Click(object sender, RoutedEventArgs e)
+    {
+        SessionMsg.Visibility = Visibility.Collapsed;
+        if (await TryAutoSessionAsync(_lifetime.Token))
+        {
+            SessionMsg.Text = "Sesión reactivada.";
+            SessionMsg.Foreground = (System.Windows.Media.Brush)FindResource("Muted");
+        }
+        else
+        {
+            SessionMsg.Text = $"No se pudo reactivar: {_lastSessionError}";
+            SessionMsg.Foreground = System.Windows.Media.Brushes.Salmon;
+        }
+        SessionMsg.Visibility = Visibility.Visible;
+    }
 }

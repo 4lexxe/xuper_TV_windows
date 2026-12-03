@@ -1320,6 +1320,18 @@
                                 HorizontalAlignment="Left" Margin="0,10,0,0" Click="SettingsPinSave_Click"/>
                         <TextBlock x:Name="SettingsPinMsg" FontSize="12" Margin="0,8,0,0" Visibility="Collapsed"/>
                     </StackPanel>
+
+                    <TextBlock Text="SESIÓN" FontSize="11" Foreground="{StaticResource Muted}" Margin="0,18,0,4"/>
+                    <TextBlock Text="Exportá tu sesión para usarla en otra PC (o para un amigo: su app la carga con «Cargar archivo de sesión»)."
+                               Foreground="{StaticResource Muted}" FontSize="11" TextWrapping="Wrap" Margin="0,0,8,0"/>
+                    <WrapPanel>
+                        <Button Content="Exportar sesión" Style="{StaticResource ActionButton}" Padding="14,7"
+                                Click="ExportSession_Click"/>
+                        <Button Content="Reactivar sesión" Margin="10,0,0,0" Padding="14,7" Background="Transparent"
+                                BorderBrush="{StaticResource Stroke}" Foreground="{StaticResource Muted}"
+                                Click="ReactivateSession_Click"/>
+                    </WrapPanel>
+                    <TextBlock x:Name="SessionMsg" FontSize="12" Margin="0,8,0,0" Visibility="Collapsed"/>
                 </StackPanel>
             </Border>
         </Grid>

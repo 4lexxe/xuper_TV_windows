@@ -23,9 +23,11 @@ public static class CurlTransport
 
     public static async Task<string> PostAsync(
         string url, string body, IDictionary<string, string> headers, CancellationToken ct = default,
-        string? proxy = null, IEnumerable<string>? resolves = null)
+        string? proxy = null, IEnumerable<string>? resolves = null, int maxTimeSeconds = 20)
     {
-        var args = new StringBuilder("-s --max-time 20 -X POST");
+        var args = new StringBuilder($"-s --max-time {maxTimeSeconds} -X POST");
+        if (!string.IsNullOrEmpty(proxy))
+            args.Append(" --connect-timeout 6");
         if (!string.IsNullOrEmpty(proxy))
             args.Append($" --proxy \"{proxy}\"");
         if (resolves != null)
@@ -71,7 +73,8 @@ public static class CurlTransport
         if (string.IsNullOrEmpty(stdout))
         {
             var err = await proc.StandardError.ReadToEndAsync(ct);
-            throw new HttpRequestException($"curl falló: {err[..Math.Min(200, err.Length)]}");
+            var detail = err.Length > 0 ? err[..Math.Min(200, err.Length)] : $"exit {proc.ExitCode}";
+            throw new HttpRequestException($"curl falló ({detail})");
         }
         return stdout;
     }

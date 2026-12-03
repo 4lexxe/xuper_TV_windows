@@ -8,3 +8,5 @@ relays.json
 domains.json
 autolog.txt
 *.log
+device.json
+activate_proxy.json

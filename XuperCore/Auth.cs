@@ -122,12 +122,13 @@ public sealed class Auth
     }
 
     /// <summary>
-    /// Bootstrap completo: snToken → active. sn fabricado tipo pm-clear.
-    /// proxy: solo se usa para v8/active (geo-block); snToken va directo.
+    /// Un intento de bootstrap: snToken (directo — no geo-bloqueado) → v8/active
+    /// (opcionalmente vía proxy http/socks5 — es el único paso geo-bloqueado,
+    /// portal100024). El body viaja cifrado 3DES por TLS end-to-end: el proxy
+    /// solo transporta, no puede leerlo ni modificarlo.
     /// </summary>
-    public async Task<Session> BootstrapAsync(DeviceFingerprint? fp = null, CancellationToken ct = default, string? proxy = null)
+    public async Task<Session> BootstrapOnceAsync(DeviceFingerprint fp, string? proxy, CancellationToken ct)
     {
-        fp ??= new DeviceFingerprint();
         var savedTok = _portal.Device.DeviceToken;
         var savedSn = _portal.Device.Sn;
         try
@@ -143,6 +144,14 @@ public sealed class Auth
                     ? _portal.Device.Sn
                     : Trace.Md5Hex(session.SnToken + "ntFT65w6itH!lHCPw7D=@qnsFC5adD28");
             _portal.Device.Sn = session.Sn;
+            if (proxy?.StartsWith("relay+", StringComparison.OrdinalIgnoreCase) == true)
+            {
+                // relay+URL = endpoint propio que reenvía la request al portal
+                // (p. ej. Cloudflare Worker) — no es un CONNECT-proxy
+                _portal.UrlOverride = proxy[6..];
+                try { return await ActiveAsync(session, ct); }
+                finally { _portal.UrlOverride = null; }
+            }
             _portal.Proxy = proxy;
             try { return await ActiveAsync(session, ct); }
             finally { _portal.Proxy = null; }
@@ -153,6 +162,13 @@ public sealed class Auth
             _portal.Device.DeviceToken = savedTok;
         }
     }
+
+    /// <summary>
+    /// Bootstrap completo: snToken → active. sn fabricado tipo pm-clear.
+    /// proxy: solo se usa para v8/active (geo-block); snToken va directo.
+    /// </summary>
+    public Task<Session> BootstrapAsync(DeviceFingerprint? fp = null, CancellationToken ct = default, string? proxy = null)
+        => BootstrapOnceAsync(fp ?? new DeviceFingerprint(), proxy, ct);
 
     public static string Md5Hex(string input) => Trace.Md5Hex(input);
 }

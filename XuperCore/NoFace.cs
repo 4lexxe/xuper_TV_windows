@@ -1,7 +1,9 @@
+using System.Net;
 using System.Net.Security;
 using System.Net.Sockets;
 using System.Security.Cryptography;
 using System.Text;
+using System.Text.Json.Nodes;
 
 namespace XuperCore;
 
@@ -133,10 +135,50 @@ public static class NoFace
     }
 
     /// <summary>
+    /// DoH público JSON (dns.google / cloudflare-dns) — fallback cuando el DoH
+    /// privado no devuelve IPs para un dominio (red que bloquea workers.dev,
+    /// perfil ControlD baneando la IP origen, etc.). Devuelve las IPs reales
+    /// del dominio: no saltan geo-block como los relays, pero rescatan al
+    /// usuario de DNS envenenado/caído del resolver local.
+    /// </summary>
+    private static async Task<List<string>> PublicDohAsync(string domain, CancellationToken ct)
+    {
+        var urls = new[]
+        {
+            ($"https://dns.google/resolve?name={domain}&type=A", false),
+            ($"https://cloudflare-dns.com/dns-query?name={domain}&type=A", true),
+        };
+        foreach (var (url, needsAccept) in urls)
+        {
+            try
+            {
+                var headers = needsAccept
+                    ? new Dictionary<string, string> { ["accept"] = "application/dns-json" }
+                    : null;
+                var body = await CurlTransport.GetAsync(url, headers, ct);
+                var answers = JsonNode.Parse(body)?["Answer"] as JsonArray;
+                var ips = new List<string>();
+                if (answers != null)
+                    foreach (var ans in answers)
+                    {
+                        if (ans?["type"]?.GetValue<int>() != 1) continue;
+                        var data = ans["data"]?.GetValue<string>();
+                        if (data != null && IPAddress.TryParse(data, out var ip) && ip.ToString() != "0.0.0.0")
+                            ips.Add(ip.ToString());
+                    }
+                if (ips.Count > 0) return ips;
+            }
+            catch { }
+        }
+        return new List<string>();
+    }
+
+    /// <summary>
     /// Resuelve dominios a IPs relay via el DoH NoFace, con cache persistente:
     /// el perfil ControlD puede bloquear por IP origen (devuelve 0.0.0.0), pero
     /// los relays siguen sirviendo — si el DoH no da IPs se usa el último mapa
-    /// conocido (relays.json).
+    /// conocido (relays.json). Si tampoco hay cache, DoH público como último
+    /// recurso (IPs reales — evita DNS envenenado, no evita geo-block).
     /// </summary>
     public static async Task<List<string>> ResolveOverridesAsync(
         IEnumerable<string> domains, string? cachePath = null, CancellationToken ct = default)
@@ -149,6 +191,14 @@ public static class NoFace
             foreach (var d in domainList)
             {
                 var ips = await DohQueryAsync(cfg, d, ct);
+                if (ips.Count > 0) fresh[d] = ips;
+            }
+
+        // último recurso para dominios sin relay ni cache: IPs reales por DoH público
+        foreach (var d in domainList)
+            if (!fresh.ContainsKey(d) && !cached.ContainsKey(d))
+            {
+                var ips = await PublicDohAsync(d, ct);
                 if (ips.Count > 0) fresh[d] = ips;
             }
 

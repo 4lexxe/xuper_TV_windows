@@ -50,6 +50,16 @@ public sealed class PortalClient
     /// <summary>Overrides DNS estilo curl --resolve ("host:port:ip") — vía relay NoFace para saltar el geo-block.</summary>
     public List<string>? ResolveOverrides { get; set; }
 
+    /// <summary>Timeout por llamada curl (seg). Se baja en reintentos con proxies — la mayoría están muertos.</summary>
+    public int MaxTimeSeconds { get; set; } = 20;
+
+    /// <summary>
+    /// Si está seteado, el POST va a esta URL en vez de https://{host}{path} —
+    /// relay de activación propio (p. ej. un Cloudflare Worker) que reenvía la
+    /// request al portal desde otra región. El body viaja igual (3DES por TLS).
+    /// </summary>
+    public string? UrlOverride { get; set; }
+
     public async Task<JsonObject> PostAsync(
         string serviceKey, string path, JsonObject bodyJson,
         bool needEncrypt = true, bool needDecrypt = true,
@@ -79,7 +89,7 @@ public sealed class PortalClient
 
     private async Task<JsonObject> PostOnce(string host, string path, string wireBody, bool needDecrypt, CancellationToken ct)
     {
-        var url = $"https://{host}{path}";
+        var url = UrlOverride ?? $"https://{host}{path}";
         using var req = new HttpRequestMessage(HttpMethod.Post, url)
         {
             Content = new StringContent(wireBody, Encoding.UTF8, "text/plain")
@@ -110,7 +120,8 @@ public sealed class PortalClient
             hdrs["x-request-trace"] = tr2.TraceId;
             hdrs["x-client-meta"] = tr2.Meta;
         }
-        var text = (await CurlTransport.PostAsync(url, wireBody, hdrs, ct, proxy: Proxy, resolves: ResolveOverrides)).Trim();
+        var text = (await CurlTransport.PostAsync(url, wireBody, hdrs, ct, proxy: Proxy, resolves: ResolveOverrides,
+            maxTimeSeconds: MaxTimeSeconds)).Trim();
         _ = req; // construido solo para documentar la request; transporte real = curl
 
         JsonObject root;
